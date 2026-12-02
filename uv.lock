@@ -2136,7 +2136,7 @@ requires-dist = [
     { name = "configargparse", specifier = ">=1.7.1" },
     { name = "gwpy", specifier = ">=4.0.0" },
     { name = "h5py", specifier = ">=3.13.0" },
-    { name = "healpy", specifier = ">=1.18.0" },
+    { name = "healpy", specifier = ">=1.19.0" },
     { name = "matplotlib", specifier = ">=3.10.0" },
     { name = "numba", specifier = ">=0.61.2" },
     { name = "numpy", specifier = ">=2.2.0,<2.6" },
