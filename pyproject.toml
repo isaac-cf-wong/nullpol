@@ -33,7 +33,7 @@ dependencies = [
   "scipy>=1.15.0,<1.19.0",
   "ConfigArgParse>=1.7.1",
   "pycbc>=2.10.0",
-  "healpy>=1.18.0",
+  "healpy>=1.19.0",
   "h5py>=3.13.0",
   "pandas>=2.3.0",
 ]
