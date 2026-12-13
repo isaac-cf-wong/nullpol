@@ -43,7 +43,7 @@ asimov = ["asimov>=0.6.0", "cbcflow>=0.6.0"]
 
 [dependency-groups]
 dev = [
-  "ruff>=0.17.6",
+  "ruff>=0.17.7",
   "prek>=0.6.1",
   "pytest-github-actions-annotate-failures>=0.4.3",
   "pytest-cov>=7.1.0",
