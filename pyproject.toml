@@ -43,14 +43,14 @@ asimov = ["asimov>=0.6.0", "cbcflow>=0.6.0"]
 
 [dependency-groups]
 dev = [
-  "ruff>=0.17.7",
+  "ruff>=0.17.8",
   "prek>=0.6.1",
   "pytest-github-actions-annotate-failures>=0.4.3",
   "pytest-cov>=7.1.0",
   "pytest-mock>=3.17.0",
   "pytest>=9.2.0",
 ]
-docs = ["zensical>=0.1.6", "mkdocstrings-python>=2.0.11"]
+docs = ["zensical>=0.1.7", "mkdocstrings-python>=2.0.11"]
 build = ["hatch>=1.18.2"]
 release = ["git-cliff>=2.14.2"]
 
