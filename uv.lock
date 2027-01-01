@@ -2128,7 +2128,7 @@ release = [
 
 [package.metadata]
 requires-dist = [
-    { name = "asimov", marker = "extra == 'asimov'", specifier = ">=0.6.0" },
+    { name = "asimov", marker = "extra == 'asimov'", specifier = ">=0.7.0" },
     { name = "bilby", specifier = ">=2.7.0" },
     { name = "bilby-pipe", specifier = ">=1.9.0" },
     { name = "cbcflow", marker = "extra == 'asimov'", specifier = ">=0.6.0" },
@@ -2136,9 +2136,9 @@ requires-dist = [
     { name = "gwpy", specifier = ">=4.0.0" },
     { name = "h5py", specifier = ">=3.13.0" },
     { name = "healpy", specifier = ">=1.19.0" },
-    { name = "matplotlib", specifier = ">=3.10.0" },
+    { name = "matplotlib", specifier = ">=3.11.0" },
     { name = "numba", specifier = ">=0.61.2" },
-    { name = "numpy", specifier = ">=2.2.0,<2.7" },
+    { name = "numpy", specifier = ">=2.3.0,<2.7" },
     { name = "pandas", specifier = ">=2.3.0" },
     { name = "pycbc", specifier = ">=2.10.0" },
     { name = "rocket-fft", specifier = ">=0.3.0" },

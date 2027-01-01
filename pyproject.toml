@@ -23,8 +23,8 @@ classifiers = [
 requires-python = ">=3.13"
 dynamic = ["version"]
 dependencies = [
-  "matplotlib>=3.10.0",
-  "numpy>=2.2.0,<2.7",
+  "matplotlib>=3.11.0",
+  "numpy>=2.3.0,<2.7",
   "bilby>=2.7.0",
   "bilby_pipe>=1.9.0",
   "gwpy>=4.0.0",
@@ -39,7 +39,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-asimov = ["asimov>=0.6.0", "cbcflow>=0.6.0"]
+asimov = ["asimov>=0.7.0", "cbcflow>=0.6.0"]
 
 [dependency-groups]
 dev = [
